@@ -1,6 +1,18 @@
 # unlimitgen-api-python-starter
 
-Минимальный Python-стартер для публичного HTTP API [UnlimitGen](https://unlimitgen.com) без внешних зависимостей (только стандартная библиотека Python 3.10+).
+## Проверка без ключа
+
+Проверьте структуру HTTP-запросов до подключения ключа.
+
+```sh
+python3 -B unlimitgen_api_starter.py --dry-run
+```
+
+![Фрагмент результата локальной проверки](offline-preview.png)
+
+[Перейти к инструкции](https://unlimitgen.com/docs/compatibility?utm_source=github&utm_medium=readme&utm_campaign=unlimitgen-api-python-starter&utm_content=quickstart)
+
+Минимальный Python-стартер для публичного HTTP API [UnlimitGen](https://unlimitgen.com?utm_source=github&utm_medium=readme&utm_campaign=unlimitgen-api-python-starter&utm_content=guide) без внешних зависимостей (только стандартная библиотека Python 3.10+).
 
 > **English summary:** Zero-dependency Python 3.10+ CLI and offline self-check starter for the UnlimitGen HTTP API (`https://api.unlimitgen.com/v1`), covering `ug_` key format validation, `Idempotency-Key` UUID generation, `GET /v1/models?operation=chat`, `POST /v1/chat/completions`, `POST /v1/images/generations` with `nano-banana-3`, and hourly quota planning across Creator, Pro, and Business plans.
 
@@ -51,19 +63,19 @@ python3 -B unlimitgen_api_starter.py --live --action models --operation chat
 
 ## Совместимость с официальным OpenAI SDK
 
-Если в проекте уже используется пакет `openai`, укажите `base_url="https://api.unlimitgen.com/v1"`, `max_retries=0` и передавайте собственный `Idempotency-Key` в `extra_headers`. Подробный пример — в [руководстве по совместимости](https://unlimitgen.com/docs/compatibility).
+Если в проекте уже используется пакет `openai`, укажите `base_url="https://api.unlimitgen.com/v1"`, `max_retries=0` и передавайте собственный `Idempotency-Key` в `extra_headers`. Подробный пример — в [руководстве по совместимости](https://unlimitgen.com/docs/compatibility?utm_source=github&utm_medium=readme&utm_campaign=unlimitgen-api-python-starter&utm_content=guide).
 
 ## Документация и ссылки
 
-- [Как пользоваться API UnlimitGen](https://unlimitgen.com/docs/api)
-- [Справочник моделей](https://unlimitgen.com/docs/api/models)
-- [Текстовый чат](https://unlimitgen.com/docs/api/chat)
-- [Генерация изображений](https://unlimitgen.com/docs/api/images)
-- [Статусы, файлы и квоты](https://unlimitgen.com/docs/api/requests)
-- [Ошибки API](https://unlimitgen.com/docs/api/errors)
-- [Спецификация OpenAPI 3.1](https://unlimitgen.com/openapi.json)
-- [Тарифы UnlimitGen](https://unlimitgen.com/pricing)
-- Поддержка: [@Unlimitgen_bot](https://t.me/Unlimitgen_bot) ([unlimitgen.com/support](https://unlimitgen.com/support))
+- [Как пользоваться API UnlimitGen](https://unlimitgen.com/docs/api?utm_source=github&utm_medium=readme&utm_campaign=unlimitgen-api-python-starter&utm_content=guide)
+- [Справочник моделей](https://unlimitgen.com/docs/api/models?utm_source=github&utm_medium=readme&utm_campaign=unlimitgen-api-python-starter&utm_content=guide)
+- [Текстовый чат](https://unlimitgen.com/docs/api/chat?utm_source=github&utm_medium=readme&utm_campaign=unlimitgen-api-python-starter&utm_content=guide)
+- [Генерация изображений](https://unlimitgen.com/docs/api/images?utm_source=github&utm_medium=readme&utm_campaign=unlimitgen-api-python-starter&utm_content=guide)
+- [Статусы, файлы и квоты](https://unlimitgen.com/docs/api/requests?utm_source=github&utm_medium=readme&utm_campaign=unlimitgen-api-python-starter&utm_content=guide)
+- [Ошибки API](https://unlimitgen.com/docs/api/errors?utm_source=github&utm_medium=readme&utm_campaign=unlimitgen-api-python-starter&utm_content=guide)
+- [Спецификация OpenAPI 3.1](https://unlimitgen.com/openapi.json?utm_source=github&utm_medium=readme&utm_campaign=unlimitgen-api-python-starter&utm_content=guide)
+- [Тарифы UnlimitGen](https://unlimitgen.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=unlimitgen-api-python-starter&utm_content=guide)
+- Поддержка: [@Unlimitgen_bot](https://t.me/Unlimitgen_bot) ([unlimitgen.com/support](https://unlimitgen.com/support?utm_source=github&utm_medium=readme&utm_campaign=unlimitgen-api-python-starter&utm_content=guide))
 
 ## Лицензия
 
